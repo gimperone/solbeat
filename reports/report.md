@@ -1,6 +1,6 @@
 # SolBeat — Solana Ecosystem Report
 
-_Auto-generated on 2026-12-02 01:33 UTC. All data collected keyless from public APIs._
+_Auto-generated on 2026-12-02 23:59 UTC. All data collected keyless from public APIs._
 
 ## 🚨 Active anomalies (0 critical, 0 warnings)
 None detected in the current window. ✅
@@ -8,44 +8,44 @@ None detected in the current window. ✅
 ## ⚡ Network performance
 | Metric | Value |
 |---|---|
-| TPS (total, ~last min avg) | 1940 |
-| TPS (non-vote) | 1940 |
+| TPS (total, ~last min avg) | 1878 |
+| TPS (non-vote) | 1878 |
 | Avg slot time | 215 ms |
 | Median tx fee | n/a |
-| Slot height | 476,385,033 |
-| Epoch progress | 74.3% (#1102) · ends in ~6.62h |
+| Slot height | 476,761,765 |
+| Epoch progress | 61.5% (#1103) · ends in ~9.94h |
 
 ## 🗳️ Validators
-- Active validators: **644** · Delinquent: **29** (0.07% of stake)
-- Total active stake: **423,074,741 SOL** · Median commission: **5%**
-- **Nakamoto coefficient: 18** validators to reach 34% stake · Top-10 hold **24.87%** of stake
-- Commission distribution: 33.1% at 0% · 52.2% at 1-9% · 14.8% at ≥10%
+- Active validators: **645** · Delinquent: **28** (0.06% of stake)
+- Total active stake: **424,455,995 SOL** · Median commission: **5%**
+- **Nakamoto coefficient: 18** validators to reach 34% stake · Top-10 hold **24.78%** of stake
+- Commission distribution: 33.0% at 0% · 52.2% at 1-9% · 14.7% at ≥10%
 
 | # | Validator | Stake (SOL) | Commission | Credits (epoch) | Status |
 |---|---|---|---|---|---|
-| 1 | HEL1USMZKAL2odpN | 16,824,278 | 0% | 1836900923786 | active |
-| 2 | Fd7btgySsrjuo25C | 16,023,997 | 7% | 1720888636880 | active |
-| 3 | DRpbCBMxVnDK7maP | 11,718,694 | 0% | 1343181672686 | active |
-| 4 | E1r4Psq84tHfQ6aP | 10,144,356 | 0% | 1108740269705 | active |
-| 5 | 7jtWrBuj9k2E5Rno | 9,949,988 | 10% | 1080467853409 | active |
-| 6 | JUPiTERkf97eKN22 | 9,630,848 | 5% | 1034757834736 | active |
-| 7 | C8Bey3LKVJHVqN6x | 9,171,707 | 7% | 1006086991879 | active |
-| 8 | EvnRmnMrd69kFdbL | 8,054,971 | 7% | 867163946222 | active |
-| 9 | Awes4Tr6TX8JDzEh | 6,976,304 | 0% | 770542608850 | active |
-| 10 | 9eGrDohdNTAo61DR | 6,743,436 | 5% | 730503622597 | active |
+| 1 | HEL1USMZKAL2odpN | 16,834,059 | 0% | 1489269622841 | active |
+| 2 | Fd7btgySsrjuo25C | 16,049,455 | 7% | 1439256082622 | active |
+| 3 | DRpbCBMxVnDK7maP | 11,641,380 | 0% | 1087677530357 | active |
+| 4 | E1r4Psq84tHfQ6aP | 10,145,838 | 0% | 915738519121 | active |
+| 5 | 7jtWrBuj9k2E5Rno | 9,932,152 | 10% | 882322300107 | active |
+| 6 | JUPiTERkf97eKN22 | 9,623,223 | 5% | 856683057135 | active |
+| 7 | C8Bey3LKVJHVqN6x | 9,175,403 | 7% | 812970769156 | active |
+| 8 | EvnRmnMrd69kFdbL | 8,077,603 | 7% | 707438924407 | active |
+| 9 | Awes4Tr6TX8JDzEh | 6,977,214 | 0% | 632823492495 | active |
+| 10 | 9eGrDohdNTAo61DR | 6,744,355 | 5% | 620882714939 | active |
 
 ## 💹 Economic indicators
 | Metric | Value |
 |---|---|
-| SOL price | $72.30 (+0.3% 24h) |
-| Market cap | $42.85B |
-| DeFi TVL (Solana) | $4.71B |
-| DEX volume 24h | $1.26B |
-| Chain fees 24h (REV proxy) | $6.9M |
-| Stablecoin supply | $12.62B |
-| SOL circulating supply | 592,595,180 |
+| SOL price | $70.42 (-2.8% 24h) |
+| Market cap | $41.73B |
+| DeFi TVL (Solana) | $4.68B |
+| DEX volume 24h | $1.31B |
+| Chain fees 24h (REV proxy) | $7.4M |
+| Stablecoin supply | $12.77B |
+| SOL circulating supply | 592,650,085 |
 | Est. daily active addresses | n/a |
-| RWA / tokenized assets TVL* | $742.9M |
+| RWA / tokenized assets TVL* | $749.5M |
 
 \* Methodology notes in README.md (sampling-based estimates, keyless data only).
 
@@ -67,8 +67,8 @@ None detected in the current window. ✅
 ## 📡 Source health
 - ✅ **news**: ok (last success 0 min ago, 7 items)
 - ✅ **defillama**: ok (last success 0 min ago, 5 items)
-- ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0} (last success 0 min ago, 0 items)
 - ✅ **coingecko**: ok (last success 0 min ago, 3 items)
+- ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0} (last success 0 min ago, 0 items)
 - ✅ **rpc**: ok (last success 0 min ago, 24 items)
 
 ---
