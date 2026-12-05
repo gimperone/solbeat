@@ -1,6 +1,6 @@
 # SolBeat — Solana Ecosystem Report
 
-_Auto-generated on 2026-12-05 13:01 UTC. All data collected keyless from public APIs._
+_Auto-generated on 2026-12-05 21:45 UTC. All data collected keyless from public APIs._
 
 ## 🚨 Active anomalies (0 critical, 0 warnings)
 None detected in the current window. ✅
@@ -8,44 +8,44 @@ None detected in the current window. ✅
 ## ⚡ Network performance
 | Metric | Value |
 |---|---|
-| TPS (total, ~last min avg) | 2138 |
-| TPS (non-vote) | 2138 |
+| TPS (total, ~last min avg) | 2291 |
+| TPS (non-vote) | 2291 |
 | Avg slot time | 214 ms |
 | Median tx fee | n/a |
-| Slot height | 477,786,318 |
-| Epoch progress | 98.7% (#1105) · ends in ~0.34h |
+| Slot height | 477,933,478 |
+| Epoch progress | 32.7% (#1106) · ends in ~17.25h |
 
 ## 🗳️ Validators
-- Active validators: **638** · Delinquent: **35** (0.09% of stake)
-- Total active stake: **420,381,217 SOL** · Median commission: **5%**
-- **Nakamoto coefficient: 19** validators to reach 34% stake · Top-10 hold **24.68%** of stake
-- Commission distribution: 32.8% at 0% · 52.5% at 1-9% · 14.7% at ≥10%
+- Active validators: **637** · Delinquent: **37** (0.32% of stake)
+- Total active stake: **416,118,878 SOL** · Median commission: **5%**
+- **Nakamoto coefficient: 18** validators to reach 34% stake · Top-10 hold **24.76%** of stake
+- Commission distribution: 33.0% at 0% · 52.7% at 1-9% · 14.3% at ≥10%
 
 | # | Validator | Stake (SOL) | Commission | Credits (epoch) | Status |
 |---|---|---|---|---|---|
-| 1 | HEL1USMZKAL2odpN | 16,534,505 | 0% | 2445971985356 | active |
-| 2 | Fd7btgySsrjuo25C | 15,961,737 | 7% | 2350238648604 | active |
-| 3 | DRpbCBMxVnDK7maP | 11,618,887 | 0% | 1649523266766 | active |
-| 4 | E1r4Psq84tHfQ6aP | 10,148,858 | 0% | 1475883873462 | active |
-| 5 | 7jtWrBuj9k2E5Rno | 9,955,170 | 10% | 1448177666206 | active |
-| 6 | C8Bey3LKVJHVqN6x | 9,122,522 | 7% | 1304259107855 | active |
-| 7 | JUPiTERkf97eKN22 | 8,883,102 | 5% | 1389935740978 | active |
-| 8 | EvnRmnMrd69kFdbL | 8,082,522 | 7% | 1174846510849 | active |
-| 9 | Awes4Tr6TX8JDzEh | 6,950,725 | 0% | 1011358845172 | active |
-| 10 | 9eGrDohdNTAo61DR | 6,473,754 | 5% | 984028719465 | active |
+| 1 | HEL1USMZKAL2odpN | 16,348,281 | 0% | 786761818389 | active |
+| 2 | Fd7btgySsrjuo25C | 16,113,945 | 7% | 763417507059 | active |
+| 3 | DRpbCBMxVnDK7maP | 11,313,499 | 0% | 555453996633 | active |
+| 4 | E1r4Psq84tHfQ6aP | 10,150,719 | 0% | 479733233715 | active |
+| 5 | 7jtWrBuj9k2E5Rno | 10,001,630 | 10% | 491516583123 | active |
+| 6 | C8Bey3LKVJHVqN6x | 9,016,646 | 7% | 432917482043 | active |
+| 7 | JUPiTERkf97eKN22 | 8,863,798 | 5% | 442813670705 | active |
+| 8 | EvnRmnMrd69kFdbL | 7,924,552 | 7% | 379756865590 | active |
+| 9 | Awes4Tr6TX8JDzEh | 6,929,095 | 0% | 336125430793 | active |
+| 10 | 5pPRHniefFjkiaAr | 6,367,830 | 5% | 300914926951 | active |
 
 ## 💹 Economic indicators
 | Metric | Value |
 |---|---|
-| SOL price | $53.97 (-18.0% 24h) |
-| Market cap | $32.01B |
-| DeFi TVL (Solana) | $4.01B |
-| DEX volume 24h | $2.37B |
+| SOL price | $57.28 (-6.5% 24h) |
+| Market cap | $33.96B |
+| DeFi TVL (Solana) | $3.94B |
+| DEX volume 24h | $2.36B |
 | Chain fees 24h (REV proxy) | $8.6M |
 | Stablecoin supply | $12.34B |
-| SOL circulating supply | 593,002,308 |
+| SOL circulating supply | 593,057,121 |
 | Est. daily active addresses | n/a |
-| RWA / tokenized assets TVL* | $409.3M |
+| RWA / tokenized assets TVL* | $401.8M |
 
 \* Methodology notes in README.md (sampling-based estimates, keyless data only).
 
@@ -67,8 +67,8 @@ None detected in the current window. ✅
 
 ## 📡 Source health
 - ✅ **news**: ok (last success 0 min ago, 8 items)
-- ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0} (last success 0 min ago, 0 items)
 - ✅ **defillama**: ok (last success 0 min ago, 5 items)
+- ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0} (last success 0 min ago, 0 items)
 - ✅ **coingecko**: ok (last success 0 min ago, 3 items)
 - ✅ **rpc**: ok (last success 0 min ago, 24 items)
 
