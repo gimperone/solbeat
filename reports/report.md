@@ -1,6 +1,6 @@
 # SolBeat — Solana Ecosystem Report
 
-_Auto-generated on 2026-12-04 21:51 UTC. All data collected keyless from public APIs._
+_Auto-generated on 2026-12-05 03:25 UTC. All data collected keyless from public APIs._
 
 ## 🚨 Active anomalies (0 critical, 0 warnings)
 None detected in the current window. ✅
@@ -8,56 +8,56 @@ None detected in the current window. ✅
 ## ⚡ Network performance
 | Metric | Value |
 |---|---|
-| TPS (total, ~last min avg) | 2838 |
-| TPS (non-vote) | 2838 |
-| Avg slot time | 215 ms |
+| TPS (total, ~last min avg) | 2637 |
+| TPS (non-vote) | 2637 |
+| Avg slot time | 214 ms |
 | Median tx fee | n/a |
-| Slot height | 477,531,127 |
-| Epoch progress | 39.6% (#1105) · ends in ~15.55h |
+| Slot height | 477,624,564 |
+| Epoch progress | 61.2% (#1105) · ends in ~9.97h |
 
 ## 🗳️ Validators
-- Active validators: **640** · Delinquent: **33** (0.05% of stake)
+- Active validators: **639** · Delinquent: **34** (0.07% of stake)
 - Total active stake: **420,381,217 SOL** · Median commission: **5%**
 - **Nakamoto coefficient: 19** validators to reach 34% stake · Top-10 hold **24.68%** of stake
-- Commission distribution: 33.0% at 0% · 52.5% at 1-9% · 14.5% at ≥10%
+- Commission distribution: 32.7% at 0% · 52.6% at 1-9% · 14.7% at ≥10%
 
 | # | Validator | Stake (SOL) | Commission | Credits (epoch) | Status |
 |---|---|---|---|---|---|
-| 1 | HEL1USMZKAL2odpN | 16,534,505 | 0% | 991565294534 | active |
-| 2 | Fd7btgySsrjuo25C | 15,961,737 | 7% | 941346321695 | active |
-| 3 | DRpbCBMxVnDK7maP | 11,618,887 | 0% | 661132578717 | active |
-| 4 | E1r4Psq84tHfQ6aP | 10,148,858 | 0% | 584091276201 | active |
-| 5 | 7jtWrBuj9k2E5Rno | 9,955,170 | 10% | 567826710070 | active |
-| 6 | C8Bey3LKVJHVqN6x | 9,122,522 | 7% | 528588582492 | active |
-| 7 | JUPiTERkf97eKN22 | 8,883,102 | 5% | 557236986263 | active |
-| 8 | EvnRmnMrd69kFdbL | 8,082,522 | 7% | 469620965572 | active |
-| 9 | Awes4Tr6TX8JDzEh | 6,950,725 | 0% | 409014266222 | active |
-| 10 | 9eGrDohdNTAo61DR | 6,473,754 | 5% | 389963688129 | active |
+| 1 | HEL1USMZKAL2odpN | 16,534,505 | 0% | 1536084563337 | active |
+| 2 | Fd7btgySsrjuo25C | 15,961,737 | 7% | 1459254527398 | active |
+| 3 | DRpbCBMxVnDK7maP | 11,618,887 | 0% | 1022318791219 | active |
+| 4 | E1r4Psq84tHfQ6aP | 10,148,858 | 0% | 912239947767 | active |
+| 5 | 7jtWrBuj9k2E5Rno | 9,955,170 | 10% | 887055304072 | active |
+| 6 | C8Bey3LKVJHVqN6x | 9,122,522 | 7% | 812446065246 | active |
+| 7 | JUPiTERkf97eKN22 | 8,883,102 | 5% | 859481826044 | active |
+| 8 | EvnRmnMrd69kFdbL | 8,082,522 | 7% | 729874997819 | active |
+| 9 | Awes4Tr6TX8JDzEh | 6,950,725 | 0% | 634621439457 | active |
+| 10 | 9eGrDohdNTAo61DR | 6,473,754 | 5% | 602915384014 | active |
 
 ## 💹 Economic indicators
 | Metric | Value |
 |---|---|
-| SOL price | $60.97 (-12.2% 24h) |
-| Market cap | $36.16B |
-| DeFi TVL (Solana) | $4.23B |
-| DEX volume 24h | $2.53B |
-| Chain fees 24h (REV proxy) | $10.7M |
-| Stablecoin supply | $12.10B |
-| SOL circulating supply | 593,002,282 |
+| SOL price | $56.81 (-16.9% 24h) |
+| Market cap | $33.64B |
+| DeFi TVL (Solana) | $3.99B |
+| DEX volume 24h | $2.38B |
+| Chain fees 24h (REV proxy) | $8.7M |
+| Stablecoin supply | $12.34B |
+| SOL circulating supply | 593,002,463 |
 | Est. daily active addresses | n/a |
-| RWA / tokenized assets TVL* | $409.6M |
+| RWA / tokenized assets TVL* | $409.3M |
 
 \* Methodology notes in README.md (sampling-based estimates, keyless data only).
 
 ## 📰 Ecosystem & community news (auto-filtered)
-- [Agave Releases] [Release v4.5.0-rc.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1) _12-04_
-- [Agave Releases] [Release v4.5.0-rc.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.0) _12-04_
-- [Agave Releases] [Release v5.0.0-alpha.1](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.1) _12-04_
-- [Agave Releases] [Release v4.5.0-beta.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-beta.0) _12-04_
-- [Agave Releases] [Release v4.4.0](https://github.com/anza-xyz/agave/releases/tag/v4.4.0) _12-04_
-- [Agave Releases] [Release v4.5.0-alpha.4](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-alpha.4) _12-04_
-- [Agave Releases] [Release v4.4.0-rc.1](https://github.com/anza-xyz/agave/releases/tag/v4.4.0-rc.1) _12-04_
-- [Cointelegraph] [‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec](https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec) _12-04_
+- [Agave Releases] [Release v4.5.0-rc.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1) _12-05_
+- [Agave Releases] [Release v4.5.0-rc.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.0) _12-05_
+- [Agave Releases] [Release v5.0.0-alpha.1](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.1) _12-05_
+- [Agave Releases] [Release v4.5.0-beta.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-beta.0) _12-05_
+- [Agave Releases] [Release v4.4.0](https://github.com/anza-xyz/agave/releases/tag/v4.4.0) _12-05_
+- [Agave Releases] [Release v4.5.0-alpha.4](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-alpha.4) _12-05_
+- [Agave Releases] [Release v4.4.0-rc.1](https://github.com/anza-xyz/agave/releases/tag/v4.4.0-rc.1) _12-05_
+- [Cointelegraph] [‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec](https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec) _12-05_
 
 ## 🛣️ Upcoming upgrades & developments (curated)
 - **Alpenglow** — research/rollout: New consensus protocol replacing TowerBFT+PoH, target ~100-150ms finality. [link](https://www.anza.xyz/blog/alpenglow-a-new-consensus-for-solana)
