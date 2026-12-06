@@ -1,6 +1,6 @@
 # SolBeat — Solana Ecosystem Report
 
-_Auto-generated on 2026-12-06 03:01 UTC. All data collected keyless from public APIs._
+_Auto-generated on 2026-12-06 12:58 UTC. All data collected keyless from public APIs._
 
 ## 🚨 Active anomalies (0 critical, 0 warnings)
 None detected in the current window. ✅
@@ -8,44 +8,44 @@ None detected in the current window. ✅
 ## ⚡ Network performance
 | Metric | Value |
 |---|---|
-| TPS (total, ~last min avg) | 1532 |
-| TPS (non-vote) | 1532 |
-| Avg slot time | 213 ms |
+| TPS (total, ~last min avg) | 1552 |
+| TPS (non-vote) | 1552 |
+| Avg slot time | 214 ms |
 | Median tx fee | n/a |
-| Slot height | 478,022,241 |
-| Epoch progress | 53.3% (#1106) · ends in ~11.94h |
+| Slot height | 478,190,012 |
+| Epoch progress | 92.1% (#1106) · ends in ~2.02h |
 
 ## 🗳️ Validators
-- Active validators: **638** · Delinquent: **36** (0.06% of stake)
+- Active validators: **639** · Delinquent: **35** (0.06% of stake)
 - Total active stake: **416,118,878 SOL** · Median commission: **5%**
 - **Nakamoto coefficient: 18** validators to reach 34% stake · Top-10 hold **24.76%** of stake
-- Commission distribution: 32.8% at 0% · 52.7% at 1-9% · 14.6% at ≥10%
+- Commission distribution: 32.7% at 0% · 52.7% at 1-9% · 14.6% at ≥10%
 
 | # | Validator | Stake (SOL) | Commission | Credits (epoch) | Status |
 |---|---|---|---|---|---|
-| 1 | HEL1USMZKAL2odpN | 16,348,281 | 0% | 1307799924833 | active |
-| 2 | Fd7btgySsrjuo25C | 16,113,945 | 7% | 1247348673717 | active |
-| 3 | DRpbCBMxVnDK7maP | 11,313,499 | 0% | 890456800243 | active |
-| 4 | E1r4Psq84tHfQ6aP | 10,150,719 | 0% | 782131534599 | active |
-| 5 | 7jtWrBuj9k2E5Rno | 10,001,630 | 10% | 777755141758 | active |
-| 6 | C8Bey3LKVJHVqN6x | 9,016,646 | 7% | 706804876812 | active |
-| 7 | JUPiTERkf97eKN22 | 8,863,798 | 5% | 703725398298 | active |
-| 8 | EvnRmnMrd69kFdbL | 7,924,552 | 7% | 622360234570 | active |
-| 9 | Awes4Tr6TX8JDzEh | 6,929,095 | 0% | 552081981437 | active |
-| 10 | 5pPRHniefFjkiaAr | 6,367,830 | 5% | 490154284258 | active |
+| 1 | HEL1USMZKAL2odpN | 16,348,281 | 0% | 2245032174737 | active |
+| 2 | Fd7btgySsrjuo25C | 16,113,945 | 7% | 2136561481315 | active |
+| 3 | DRpbCBMxVnDK7maP | 11,313,499 | 0% | 1563924665376 | active |
+| 4 | E1r4Psq84tHfQ6aP | 10,150,719 | 0% | 1357472253117 | active |
+| 5 | 7jtWrBuj9k2E5Rno | 10,001,630 | 10% | 1348807092717 | active |
+| 6 | C8Bey3LKVJHVqN6x | 9,016,646 | 7% | 1220011936821 | active |
+| 7 | JUPiTERkf97eKN22 | 8,863,798 | 5% | 1218126385173 | active |
+| 8 | EvnRmnMrd69kFdbL | 7,924,552 | 7% | 1077305957678 | active |
+| 9 | Awes4Tr6TX8JDzEh | 6,929,095 | 0% | 942710153299 | active |
+| 10 | 5pPRHniefFjkiaAr | 6,367,830 | 5% | 844753376564 | active |
 
 ## 💹 Economic indicators
 | Metric | Value |
 |---|---|
-| SOL price | $59.12 (+5.3% 24h) |
-| Market cap | $35.02B |
-| DeFi TVL (Solana) | $3.99B |
-| DEX volume 24h | $2.26B |
-| Chain fees 24h (REV proxy) | $7.1M |
+| SOL price | $61.57 (+14.1% 24h) |
+| Market cap | $36.52B |
+| DeFi TVL (Solana) | $4.10B |
+| DEX volume 24h | $2.23B |
+| Chain fees 24h (REV proxy) | $6.8M |
 | Stablecoin supply | $12.24B |
-| SOL circulating supply | 593,057,033 |
+| SOL circulating supply | 593,056,901 |
 | Est. daily active addresses | n/a |
-| RWA / tokenized assets TVL* | $398.8M |
+| RWA / tokenized assets TVL* | $399.0M |
 
 \* Methodology notes in README.md (sampling-based estimates, keyless data only).
 
@@ -66,8 +66,8 @@ None detected in the current window. ✅
 - **Agave v2.x** — mainnet: Anza's maintained validator client; ongoing scheduling/priority-fee market improvements. [link](https://github.com/anza-xyz/agave)
 
 ## 📡 Source health
-- ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0} (last success 0 min ago, 0 items)
 - ✅ **news**: ok (last success 0 min ago, 8 items)
+- ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0} (last success 0 min ago, 0 items)
 - ✅ **defillama**: ok (last success 0 min ago, 5 items)
 - ✅ **coingecko**: ok (last success 0 min ago, 3 items)
 - ✅ **rpc**: ok (last success 0 min ago, 24 items)
