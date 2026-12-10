@@ -1,6 +1,6 @@
 # SolBeat — Solana Ecosystem Report
 
-_Auto-generated on 2026-12-09 16:03 UTC. All data collected keyless from public APIs._
+_Auto-generated on 2026-12-10 06:34 UTC. All data collected keyless from public APIs._
 
 ## 🚨 Active anomalies (0 critical, 0 warnings)
 None detected in the current window. ✅
@@ -8,56 +8,56 @@ None detected in the current window. ✅
 ## ⚡ Network performance
 | Metric | Value |
 |---|---|
-| TPS (total, ~last min avg) | 1911 |
-| TPS (non-vote) | 1911 |
+| TPS (total, ~last min avg) | 1223 |
+| TPS (non-vote) | 1223 |
 | Avg slot time | 214 ms |
 | Median tx fee | n/a |
-| Slot height | 479,456,938 |
-| Epoch progress | 85.4% (#1109) · ends in ~3.74h |
+| Slot height | 479,700,475 |
+| Epoch progress | 41.8% (#1110) · ends in ~14.93h |
 
 ## 🗳️ Validators
-- Active validators: **636** · Delinquent: **38** (0.02% of stake)
-- Total active stake: **412,795,475 SOL** · Median commission: **5%**
-- **Nakamoto coefficient: 19** validators to reach 34% stake · Top-10 hold **25.07%** of stake
-- Commission distribution: 32.5% at 0% · 53.0% at 1-9% · 14.5% at ≥10%
+- Active validators: **636** · Delinquent: **39** (0.05% of stake)
+- Total active stake: **413,706,092 SOL** · Median commission: **5%**
+- **Nakamoto coefficient: 19** validators to reach 34% stake · Top-10 hold **25.03%** of stake
+- Commission distribution: 32.4% at 0% · 53.1% at 1-9% · 14.5% at ≥10%
 
 | # | Validator | Stake (SOL) | Commission | Credits (epoch) | Status |
 |---|---|---|---|---|---|
-| 1 | HEL1USMZKAL2odpN | 16,257,790 | 0% | 2056753821002 | active |
-| 2 | Fd7btgySsrjuo25C | 16,202,296 | 7% | 2052041555957 | active |
-| 3 | DRpbCBMxVnDK7maP | 11,349,123 | 0% | 1390276411134 | active |
-| 4 | 7jtWrBuj9k2E5Rno | 10,218,770 | 10% | 1275915554205 | active |
-| 5 | E1r4Psq84tHfQ6aP | 10,157,192 | 0% | 1283895046410 | active |
-| 6 | C8Bey3LKVJHVqN6x | 9,023,233 | 7% | 1127605311920 | active |
-| 7 | JUPiTERkf97eKN22 | 8,889,433 | 5% | 1130558580881 | active |
-| 8 | EvnRmnMrd69kFdbL | 7,941,890 | 7% | 978188790811 | active |
-| 9 | Awes4Tr6TX8JDzEh | 7,033,699 | 0% | 865910112246 | active |
-| 10 | 5pPRHniefFjkiaAr | 6,421,685 | 5% | 805283873133 | active |
+| 1 | HEL1USMZKAL2odpN | 16,329,808 | 0% | 988154212421 | active |
+| 2 | Fd7btgySsrjuo25C | 16,203,185 | 7% | 1021803767080 | active |
+| 3 | DRpbCBMxVnDK7maP | 11,479,219 | 0% | 703971535366 | active |
+| 4 | 7jtWrBuj9k2E5Rno | 10,197,784 | 10% | 630261771745 | active |
+| 5 | E1r4Psq84tHfQ6aP | 10,103,111 | 0% | 603098943621 | active |
+| 6 | C8Bey3LKVJHVqN6x | 8,931,992 | 7% | 576088315108 | active |
+| 7 | JUPiTERkf97eKN22 | 8,901,117 | 5% | 561526591027 | active |
+| 8 | EvnRmnMrd69kFdbL | 7,947,829 | 7% | 503360308542 | active |
+| 9 | Awes4Tr6TX8JDzEh | 7,006,837 | 0% | 439666026427 | active |
+| 10 | 5pPRHniefFjkiaAr | 6,438,151 | 5% | 406469959149 | active |
 
 ## 💹 Economic indicators
 | Metric | Value |
 |---|---|
-| SOL price | $62.79 (+7.0% 24h) |
-| Market cap | $37.29B |
-| DeFi TVL (Solana) | $4.39B |
+| SOL price | $60.79 (+2.1% 24h) |
+| Market cap | $36.10B |
+| DeFi TVL (Solana) | $4.37B |
 | DEX volume 24h | $1.04B |
 | Chain fees 24h (REV proxy) | $5.9M |
-| Stablecoin supply | $13.41B |
-| SOL circulating supply | 593,866,039 |
+| Stablecoin supply | $13.63B |
+| SOL circulating supply | 593,920,914 |
 | Est. daily active addresses | n/a |
-| RWA / tokenized assets TVL* | $431.6M |
+| RWA / tokenized assets TVL* | $435.5M |
 
 \* Methodology notes in README.md (sampling-based estimates, keyless data only).
 
 ## 📰 Ecosystem & community news (auto-filtered)
-- [Agave Releases] [Release v4.5.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0) _12-09_
-- [Agave Releases] [Release v5.0.0-alpha.2](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2) _12-09_
-- [Agave Releases] [Release v4.5.0-rc.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1) _12-09_
-- [Agave Releases] [Release v4.5.0-rc.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.0) _12-09_
-- [Agave Releases] [Release v5.0.0-alpha.1](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.1) _12-09_
-- [Agave Releases] [Release v4.5.0-beta.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-beta.0) _12-09_
-- [Agave Releases] [Release v4.4.0](https://github.com/anza-xyz/agave/releases/tag/v4.4.0) _12-09_
-- [Agave Releases] [Release v4.5.0-alpha.4](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-alpha.4) _12-09_
+- [Agave Releases] [Release v4.5.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0) _12-10_
+- [Agave Releases] [Release v5.0.0-alpha.2](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2) _12-10_
+- [Agave Releases] [Release v4.5.0-rc.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1) _12-10_
+- [Agave Releases] [Release v4.5.0-rc.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.0) _12-10_
+- [Agave Releases] [Release v5.0.0-alpha.1](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.1) _12-10_
+- [Agave Releases] [Release v4.5.0-beta.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-beta.0) _12-10_
+- [Agave Releases] [Release v4.4.0](https://github.com/anza-xyz/agave/releases/tag/v4.4.0) _12-10_
+- [Agave Releases] [Release v4.5.0-alpha.4](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-alpha.4) _12-10_
 
 ## 🛣️ Upcoming upgrades & developments (curated)
 - **Alpenglow** — research/rollout: New consensus protocol replacing TowerBFT+PoH, target ~100-150ms finality. [link](https://www.anza.xyz/blog/alpenglow-a-new-consensus-for-solana)
@@ -66,11 +66,11 @@ None detected in the current window. ✅
 - **Agave v2.x** — mainnet: Anza's maintained validator client; ongoing scheduling/priority-fee market improvements. [link](https://github.com/anza-xyz/agave)
 
 ## 📡 Source health
+- ✅ **news**: ok (last success 0 min ago, 10 items)
 - ✅ **defillama**: ok (last success 0 min ago, 5 items)
-- ✅ **news**: ok (last success 0 min ago, 8 items)
+- ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0} (last success 0 min ago, 0 items)
 - ✅ **coingecko**: ok (last success 0 min ago, 3 items)
 - ✅ **rpc**: ok (last success 0 min ago, 24 items)
-- ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0} (last success 0 min ago, 0 items)
 
 ---
 _Generated by [SolBeat](https://github.com/) — pure Python stdlib, zero API keys._
