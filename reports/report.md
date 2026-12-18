@@ -1,51 +1,51 @@
 # SolBeat — Solana Ecosystem Report
 
-_Auto-generated on 2026-12-18 10:58 UTC. All data collected keyless from public APIs._
+_Auto-generated on 2026-12-18 16:41 UTC. All data collected keyless from public APIs._
 
-## 🚨 Active anomalies (0 critical, 1 warnings)
-- 🟡 `delinquent_stake_pct` Delinquent stake 1.11% elevated _(12-18 10:58 UTC)_
+## 🚨 Active anomalies (0 critical, 0 warnings)
+None detected in the current window. ✅
 
 ## ⚡ Network performance
 | Metric | Value |
 |---|---|
-| TPS (total, ~last min avg) | 1254 |
-| TPS (non-vote) | 1254 |
-| Avg slot time | 217 ms |
+| TPS (total, ~last min avg) | 2028 |
+| TPS (non-vote) | 2028 |
+| Avg slot time | 216 ms |
 | Median tx fee | n/a |
-| Slot height | 482,979,090 |
-| Epoch progress | 0.7% (#1118) · ends in ~25.88h |
+| Slot height | 483,073,890 |
+| Epoch progress | 22.6% (#1118) · ends in ~20.09h |
 
 ## 🗳️ Validators
-- Active validators: **639** · Delinquent: **45** (1.11% of stake)
+- Active validators: **640** · Delinquent: **44** (0.01% of stake)
 - Total active stake: **413,000,497 SOL** · Median commission: **5%**
 - **Nakamoto coefficient: 19** validators to reach 34% stake · Top-10 hold **25.15%** of stake
-- Commission distribution: 32.4% at 0% · 53.1% at 1-9% · 14.6% at ≥10%
+- Commission distribution: 32.3% at 0% · 53.1% at 1-9% · 14.5% at ≥10%
 
 | # | Validator | Stake (SOL) | Commission | Credits (epoch) | Status |
 |---|---|---|---|---|---|
-| 1 | AgasPtDaFpC1b9Zu | 16,545,408 | 7% | 17014034258 | active |
-| 2 | HEL1USMZKAL2odpN | 16,296,380 | 0% | 17797813871 | active |
-| 3 | DRpbCBMxVnDK7maP | 11,045,708 | 0% | 10134196255 | active |
-| 4 | 7jtWrBuj9k2E5Rno | 10,323,790 | 10% | 13173997486 | active |
-| 5 | E1r4Psq84tHfQ6aP | 9,984,767 | 0% | 11841446760 | active |
-| 6 | E8fRwe9kbkZLYVMq | 9,219,285 | 7% | 8558400336 | active |
-| 7 | JUPiTERkf97eKN22 | 8,921,892 | 5% | 10987018225 | active |
-| 8 | EvnRmnMrd69kFdbL | 8,082,196 | 7% | 9690917056 | active |
-| 9 | Awes4Tr6TX8JDzEh | 6,932,650 | 0% | 7372908207 | active |
-| 10 | 5pPRHniefFjkiaAr | 6,523,885 | 5% | 7994962341 | active |
+| 1 | AgasPtDaFpC1b9Zu | 16,545,408 | 7% | 559540376380 | active |
+| 2 | HEL1USMZKAL2odpN | 16,296,380 | 0% | 538966005873 | active |
+| 3 | DRpbCBMxVnDK7maP | 11,045,708 | 0% | 368799564107 | active |
+| 4 | 7jtWrBuj9k2E5Rno | 10,323,790 | 10% | 352319158691 | active |
+| 5 | E1r4Psq84tHfQ6aP | 9,984,767 | 0% | 339869541764 | active |
+| 6 | E8fRwe9kbkZLYVMq | 9,219,285 | 7% | 308005237435 | active |
+| 7 | JUPiTERkf97eKN22 | 8,921,892 | 5% | 293412552732 | active |
+| 8 | EvnRmnMrd69kFdbL | 8,082,196 | 7% | 272796278252 | active |
+| 9 | Awes4Tr6TX8JDzEh | 6,932,650 | 0% | 237709236418 | active |
+| 10 | 5pPRHniefFjkiaAr | 6,523,885 | 5% | 220727914732 | active |
 
 ## 💹 Economic indicators
 | Metric | Value |
 |---|---|
-| SOL price | $55.37 (-2.4% 24h) |
-| Market cap | $32.96B |
-| DeFi TVL (Solana) | $3.90B |
-| DEX volume 24h | $1.08B |
+| SOL price | $56.73 (-1.1% 24h) |
+| Market cap | $33.80B |
+| DeFi TVL (Solana) | $3.89B |
+| DEX volume 24h | $1.07B |
 | Chain fees 24h (REV proxy) | $6.1M |
 | Stablecoin supply | $13.01B |
-| SOL circulating supply | 595,707,588 |
+| SOL circulating supply | 595,707,328 |
 | Est. daily active addresses | n/a |
-| RWA / tokenized assets TVL* | $766.8M |
+| RWA / tokenized assets TVL* | $767.7M |
 
 \* Methodology notes in README.md (sampling-based estimates, keyless data only).
 
@@ -68,8 +68,8 @@ _Auto-generated on 2026-12-18 10:58 UTC. All data collected keyless from public 
 ## 📡 Source health
 - ✅ **news**: ok (last success 0 min ago, 10 items)
 - ✅ **defillama**: ok (last success 0 min ago, 5 items)
-- ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0} (last success 0 min ago, 0 items)
 - ✅ **coingecko**: ok (last success 0 min ago, 3 items)
+- ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0} (last success 0 min ago, 0 items)
 - ✅ **rpc**: ok (last success 0 min ago, 24 items)
 
 ---
