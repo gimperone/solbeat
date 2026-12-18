@@ -1,51 +1,51 @@
 # SolBeat — Solana Ecosystem Report
 
-_Auto-generated on 2026-12-18 04:26 UTC. All data collected keyless from public APIs._
+_Auto-generated on 2026-12-18 10:58 UTC. All data collected keyless from public APIs._
 
-## 🚨 Active anomalies (0 critical, 0 warnings)
-None detected in the current window. ✅
+## 🚨 Active anomalies (0 critical, 1 warnings)
+- 🟡 `delinquent_stake_pct` Delinquent stake 1.11% elevated _(12-18 10:58 UTC)_
 
 ## ⚡ Network performance
 | Metric | Value |
 |---|---|
-| TPS (total, ~last min avg) | 1353 |
-| TPS (non-vote) | 1353 |
-| Avg slot time | 218 ms |
+| TPS (total, ~last min avg) | 1254 |
+| TPS (non-vote) | 1254 |
+| Avg slot time | 217 ms |
 | Median tx fee | n/a |
-| Slot height | 482,871,257 |
-| Epoch progress | 75.8% (#1117) · ends in ~6.33h |
+| Slot height | 482,979,090 |
+| Epoch progress | 0.7% (#1118) · ends in ~25.88h |
 
 ## 🗳️ Validators
-- Active validators: **639** · Delinquent: **44** (0.01% of stake)
-- Total active stake: **413,133,586 SOL** · Median commission: **5%**
-- **Nakamoto coefficient: 19** validators to reach 34% stake · Top-10 hold **25.14%** of stake
-- Commission distribution: 32.1% at 0% · 53.2% at 1-9% · 14.7% at ≥10%
+- Active validators: **639** · Delinquent: **45** (1.11% of stake)
+- Total active stake: **413,000,497 SOL** · Median commission: **5%**
+- **Nakamoto coefficient: 19** validators to reach 34% stake · Top-10 hold **25.15%** of stake
+- Commission distribution: 32.4% at 0% · 53.1% at 1-9% · 14.6% at ≥10%
 
 | # | Validator | Stake (SOL) | Commission | Credits (epoch) | Status |
 |---|---|---|---|---|---|
-| 1 | AgasPtDaFpC1b9Zu | 16,516,919 | 7% | 1857310868431 | active |
-| 2 | HEL1USMZKAL2odpN | 16,375,158 | 0% | 1842800682434 | active |
-| 3 | DRpbCBMxVnDK7maP | 11,059,286 | 0% | 1245506438945 | active |
-| 4 | 7jtWrBuj9k2E5Rno | 10,366,289 | 10% | 1159433569907 | active |
-| 5 | E1r4Psq84tHfQ6aP | 9,980,527 | 0% | 1122765932095 | active |
-| 6 | E8fRwe9kbkZLYVMq | 9,151,826 | 7% | 1018205301423 | active |
-| 7 | JUPiTERkf97eKN22 | 8,907,483 | 5% | 1009206210644 | active |
-| 8 | EvnRmnMrd69kFdbL | 8,073,209 | 7% | 898625843618 | active |
-| 9 | Awes4Tr6TX8JDzEh | 6,932,691 | 0% | 779915584997 | active |
-| 10 | 5pPRHniefFjkiaAr | 6,498,498 | 5% | 734463611187 | active |
+| 1 | AgasPtDaFpC1b9Zu | 16,545,408 | 7% | 17014034258 | active |
+| 2 | HEL1USMZKAL2odpN | 16,296,380 | 0% | 17797813871 | active |
+| 3 | DRpbCBMxVnDK7maP | 11,045,708 | 0% | 10134196255 | active |
+| 4 | 7jtWrBuj9k2E5Rno | 10,323,790 | 10% | 13173997486 | active |
+| 5 | E1r4Psq84tHfQ6aP | 9,984,767 | 0% | 11841446760 | active |
+| 6 | E8fRwe9kbkZLYVMq | 9,219,285 | 7% | 8558400336 | active |
+| 7 | JUPiTERkf97eKN22 | 8,921,892 | 5% | 10987018225 | active |
+| 8 | EvnRmnMrd69kFdbL | 8,082,196 | 7% | 9690917056 | active |
+| 9 | Awes4Tr6TX8JDzEh | 6,932,650 | 0% | 7372908207 | active |
+| 10 | 5pPRHniefFjkiaAr | 6,523,885 | 5% | 7994962341 | active |
 
 ## 💹 Economic indicators
 | Metric | Value |
 |---|---|
-| SOL price | $55.60 (+0.1% 24h) |
-| Market cap | $33.11B |
-| DeFi TVL (Solana) | $3.93B |
+| SOL price | $55.37 (-2.4% 24h) |
+| Market cap | $32.96B |
+| DeFi TVL (Solana) | $3.90B |
 | DEX volume 24h | $1.08B |
-| Chain fees 24h (REV proxy) | $6.2M |
+| Chain fees 24h (REV proxy) | $6.1M |
 | Stablecoin supply | $13.01B |
-| SOL circulating supply | 595,652,242 |
+| SOL circulating supply | 595,707,588 |
 | Est. daily active addresses | n/a |
-| RWA / tokenized assets TVL* | $766.2M |
+| RWA / tokenized assets TVL* | $766.8M |
 
 \* Methodology notes in README.md (sampling-based estimates, keyless data only).
 
