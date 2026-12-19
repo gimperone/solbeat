@@ -1,6 +1,6 @@
 # SolBeat — Solana Ecosystem Report
 
-_Auto-generated on 2026-12-19 05:57 UTC. All data collected keyless from public APIs._
+_Auto-generated on 2026-12-19 11:50 UTC. All data collected keyless from public APIs._
 
 ## 🚨 Active anomalies (0 critical, 0 warnings)
 None detected in the current window. ✅
@@ -8,12 +8,12 @@ None detected in the current window. ✅
 ## ⚡ Network performance
 | Metric | Value |
 |---|---|
-| TPS (total, ~last min avg) | 1428 |
-| TPS (non-vote) | 1428 |
-| Avg slot time | 218 ms |
+| TPS (total, ~last min avg) | 1223 |
+| TPS (non-vote) | 1223 |
+| Avg slot time | 217 ms |
 | Median tx fee | n/a |
-| Slot height | 483,293,765 |
-| Epoch progress | 73.5% (#1118) · ends in ~6.91h |
+| Slot height | 483,391,398 |
+| Epoch progress | 96.2% (#1118) · ends in ~1.0h |
 
 ## 🗳️ Validators
 - Active validators: **640** · Delinquent: **44** (0.01% of stake)
@@ -23,27 +23,27 @@ None detected in the current window. ✅
 
 | # | Validator | Stake (SOL) | Commission | Credits (epoch) | Status |
 |---|---|---|---|---|---|
-| 1 | AgasPtDaFpC1b9Zu | 16,545,408 | 7% | 1775367016997 | active |
-| 2 | HEL1USMZKAL2odpN | 16,296,380 | 0% | 1758298034472 | active |
-| 3 | DRpbCBMxVnDK7maP | 11,045,708 | 0% | 1194235753449 | active |
-| 4 | 7jtWrBuj9k2E5Rno | 10,323,790 | 10% | 1141981499231 | active |
-| 5 | E1r4Psq84tHfQ6aP | 9,984,767 | 0% | 1095937731795 | active |
-| 6 | E8fRwe9kbkZLYVMq | 9,219,285 | 7% | 1003339024092 | active |
-| 7 | JUPiTERkf97eKN22 | 8,921,892 | 5% | 961890213538 | active |
-| 8 | EvnRmnMrd69kFdbL | 8,082,196 | 7% | 896081416503 | active |
-| 9 | Awes4Tr6TX8JDzEh | 6,932,650 | 0% | 757897827743 | active |
-| 10 | 5pPRHniefFjkiaAr | 6,523,885 | 5% | 713433569172 | active |
+| 1 | AgasPtDaFpC1b9Zu | 16,545,408 | 7% | 2334997395023 | active |
+| 2 | HEL1USMZKAL2odpN | 16,296,380 | 0% | 2304466121034 | active |
+| 3 | DRpbCBMxVnDK7maP | 11,045,708 | 0% | 1555893897622 | active |
+| 4 | 7jtWrBuj9k2E5Rno | 10,323,790 | 10% | 1486831480243 | active |
+| 5 | E1r4Psq84tHfQ6aP | 9,984,767 | 0% | 1423860717239 | active |
+| 6 | E8fRwe9kbkZLYVMq | 9,219,285 | 7% | 1312799260785 | active |
+| 7 | JUPiTERkf97eKN22 | 8,921,892 | 5% | 1255023497803 | active |
+| 8 | EvnRmnMrd69kFdbL | 8,082,196 | 7% | 1156717448716 | active |
+| 9 | Awes4Tr6TX8JDzEh | 6,932,650 | 0% | 992276067707 | active |
+| 10 | 5pPRHniefFjkiaAr | 6,523,885 | 5% | 937971114288 | active |
 
 ## 💹 Economic indicators
 | Metric | Value |
 |---|---|
-| SOL price | $60.22 (+8.3% 24h) |
-| Market cap | $35.87B |
-| DeFi TVL (Solana) | $4.09B |
-| DEX volume 24h | $1.07B |
+| SOL price | $60.23 (+8.9% 24h) |
+| Market cap | $35.89B |
+| DeFi TVL (Solana) | $4.10B |
+| DEX volume 24h | $1.01B |
 | Chain fees 24h (REV proxy) | $6.4M |
 | Stablecoin supply | $12.88B |
-| SOL circulating supply | 595,703,284 |
+| SOL circulating supply | 595,703,210 |
 | Est. daily active addresses | n/a |
 | RWA / tokenized assets TVL* | $760.6M |
 
@@ -66,9 +66,9 @@ None detected in the current window. ✅
 - **Agave v2.x** — mainnet: Anza's maintained validator client; ongoing scheduling/priority-fee market improvements. [link](https://github.com/anza-xyz/agave)
 
 ## 📡 Source health
-- ✅ **news**: ok (last success 0 min ago, 10 items)
-- ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0} (last success 0 min ago, 0 items)
 - ✅ **defillama**: ok (last success 0 min ago, 5 items)
+- ✅ **news**: ok (last success 0 min ago, 10 items)
+- ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 2, 'fee_sample_blocks': 1} (last success 0 min ago, 0 items)
 - ✅ **coingecko**: ok (last success 0 min ago, 3 items)
 - ✅ **rpc**: ok (last success 0 min ago, 24 items)
 
