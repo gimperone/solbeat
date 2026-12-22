@@ -1,348 +1,348 @@
 {
   "schema_version": "1.1",
-  "generated_at": 1797937556.9450426,
+  "generated_at": 1797965630.0651178,
   "metrics": {
-    "defi_tvl_usd": 3967954190.534106,
+    "defi_tvl_usd": 3958387914.337766,
     "stablecoin_supply_usd": 12737965964.15,
-    "dex_volume_24h_usd": 917253297.96,
-    "fees_24h_usd": 5516241.379999998,
-    "rwa_tvl_usd": 759658724.4293264,
-    "sol_price_usd": 57.83,
-    "sol_price_change_24h_pct": 0.11234979505247576,
-    "sol_market_cap_usd": 34437110979.258545,
-    "slot": 484577130,
-    "epoch": 1121,
-    "epoch_progress_pct": 70.62,
-    "block_height": 462578448,
+    "dex_volume_24h_usd": 956141674.96,
+    "fees_24h_usd": 5637511.389999998,
+    "rwa_tvl_usd": 760679055.8624027,
+    "sol_price_usd": 57.31,
+    "sol_price_change_24h_pct": 0.14089254507203117,
+    "sol_market_cap_usd": 34156790496.671616,
+    "slot": 484706511,
+    "epoch": 1122,
+    "epoch_progress_pct": 0.57,
+    "block_height": 462707801,
     "slots_in_epoch": 432000,
-    "tps_total": 1336.1,
-    "tps_non_vote": 1336.1,
-    "avg_slot_ms": 216.2,
-    "sol_total_supply": 639676821.49,
-    "sol_circulating_supply": 595967979.47,
+    "tps_total": 2198.2,
+    "tps_non_vote": 2198.2,
+    "avg_slot_ms": 217.1,
+    "sol_total_supply": 639737422.17,
+    "sol_circulating_supply": 596023144.91,
     "rpc_health": 1.0,
-    "slot_source_divergence": 33,
+    "slot_source_divergence": 32,
     "jupiter_tx_lag_slots": 0,
-    "jupiter_signatures_per_min": 857.1,
-    "validators_active": 641,
-    "validators_delinquent": 47,
-    "delinquent_stake_pct": 0.037,
-    "nakamoto_coefficient": 19,
-    "top10_stake_pct": 25.21,
-    "commission_0_pct": 32.0,
-    "commission_high_pct": 14.7,
-    "epoch_slots_remaining": 126870,
-    "epoch_eta_hours": 7.62,
-    "collected_at": 1797937556.94376
+    "jupiter_signatures_per_min": 6000.0,
+    "validators_active": 640,
+    "validators_delinquent": 50,
+    "delinquent_stake_pct": 0.492,
+    "nakamoto_coefficient": 18,
+    "top10_stake_pct": 25.03,
+    "commission_0_pct": 32.3,
+    "commission_high_pct": 14.4,
+    "epoch_slots_remaining": 429489,
+    "epoch_eta_hours": 25.9,
+    "collected_at": 1797965630.063686
   },
   "validators": [
     {
       "name": "AgasPtDaFpC1b9Zu",
       "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
-      "activated_stake_sol": 16705804,
+      "activated_stake_sol": 16724183,
       "commission": 7,
-      "epoch_credit_current": 1722032295848,
+      "epoch_credit_current": 15430922096,
       "delinquent": false,
       "stake_share_pct": 100.0
     },
     {
       "name": "HEL1USMZKAL2odpN",
       "vote_pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
-      "activated_stake_sol": 16293659,
+      "activated_stake_sol": 16297727,
       "commission": 0,
-      "epoch_credit_current": 1681552709567,
+      "epoch_credit_current": 12134443696,
       "delinquent": false,
-      "stake_share_pct": 97.53
+      "stake_share_pct": 97.45
     },
     {
       "name": "DRpbCBMxVnDK7maP",
       "vote_pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
-      "activated_stake_sol": 11068164,
+      "activated_stake_sol": 11071957,
       "commission": 0,
-      "epoch_credit_current": 1201707407861,
+      "epoch_credit_current": 10165419976,
       "delinquent": false,
-      "stake_share_pct": 66.25
+      "stake_share_pct": 66.2
     },
     {
       "name": "7jtWrBuj9k2E5Rno",
       "vote_pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
-      "activated_stake_sol": 10432151,
+      "activated_stake_sol": 10439983,
       "commission": 10,
-      "epoch_credit_current": 1083633722734,
+      "epoch_credit_current": 8958679378,
       "delinquent": false,
-      "stake_share_pct": 62.45
+      "stake_share_pct": 62.42
     },
     {
       "name": "E1r4Psq84tHfQ6aP",
       "vote_pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
-      "activated_stake_sol": 9988496,
+      "activated_stake_sol": 9876489,
       "commission": 0,
-      "epoch_credit_current": 1051040891812,
+      "epoch_credit_current": 8847294446,
       "delinquent": false,
-      "stake_share_pct": 59.79
+      "stake_share_pct": 59.06
     },
     {
       "name": "E8fRwe9kbkZLYVMq",
       "vote_pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
-      "activated_stake_sol": 9239145,
+      "activated_stake_sol": 9256642,
       "commission": 7,
-      "epoch_credit_current": 965658256301,
+      "epoch_credit_current": 8521347574,
       "delinquent": false,
-      "stake_share_pct": 55.3
+      "stake_share_pct": 55.35
     },
     {
       "name": "JUPiTERkf97eKN22",
       "vote_pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
-      "activated_stake_sol": 8932400,
+      "activated_stake_sol": 8918133,
       "commission": 5,
-      "epoch_credit_current": 940780829068,
+      "epoch_credit_current": 7819998764,
       "delinquent": false,
-      "stake_share_pct": 53.47
+      "stake_share_pct": 53.32
     },
     {
       "name": "EvnRmnMrd69kFdbL",
       "vote_pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
-      "activated_stake_sol": 8104879,
+      "activated_stake_sol": 8112296,
       "commission": 7,
-      "epoch_credit_current": 853346739009,
+      "epoch_credit_current": 8315872296,
       "delinquent": false,
-      "stake_share_pct": 48.52
+      "stake_share_pct": 48.51
     },
     {
       "name": "Awes4Tr6TX8JDzEh",
       "vote_pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
-      "activated_stake_sol": 6939401,
+      "activated_stake_sol": 6942384,
       "commission": 0,
-      "epoch_credit_current": 714537173674,
+      "epoch_credit_current": 4410641676,
       "delinquent": false,
-      "stake_share_pct": 41.54
+      "stake_share_pct": 41.51
     },
     {
       "name": "5pPRHniefFjkiaAr",
       "vote_pubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
-      "activated_stake_sol": 6563335,
+      "activated_stake_sol": 6544999,
       "commission": 5,
-      "epoch_credit_current": 684624074971,
+      "epoch_credit_current": 3967174081,
       "delinquent": false,
-      "stake_share_pct": 39.29
+      "stake_share_pct": 39.13
     },
     {
       "name": "5Cchr1XGEg7dbBXB",
       "vote_pubkey": "GHViLgbrJdZDPb6sphRbeuPNM9cmjsFuGWzrTF1sKF5n",
-      "activated_stake_sol": 6237806,
+      "activated_stake_sol": 6269125,
       "commission": 10,
-      "epoch_credit_current": 643554071237,
+      "epoch_credit_current": 5810804764,
       "delinquent": false,
-      "stake_share_pct": 37.34
+      "stake_share_pct": 37.49
+    },
+    {
+      "name": "9eGrDohdNTAo61DR",
+      "vote_pubkey": "CvSb7wdQAFpHuSpTYTJnX5SYH4hCfQ9VuGnqrKaKwycB",
+      "activated_stake_sol": 5517362,
+      "commission": 5,
+      "epoch_credit_current": 3035111950,
+      "delinquent": false,
+      "stake_share_pct": 32.99
     },
     {
       "name": "Fc6NNdS2j3EmrWbU",
       "vote_pubkey": "2tucttroqFNXsrYeMBQ8LfzKNfgwT2rHBzAF6RzbbHEp",
-      "activated_stake_sol": 4614472,
+      "activated_stake_sol": 4655476,
       "commission": 5,
-      "epoch_credit_current": 483661218333,
+      "epoch_credit_current": 4259178526,
       "delinquent": false,
-      "stake_share_pct": 27.62
+      "stake_share_pct": 27.84
     },
     {
       "name": "9jxgosAfHgHzwnxs",
       "vote_pubkey": "HZKopZYvv8v6un2H6KUNVQCnK5zM9emKKezvqhTBSpEc",
       "activated_stake_sol": 4477330,
       "commission": 100,
-      "epoch_credit_current": 472531635620,
+      "epoch_credit_current": 3917712888,
       "delinquent": false,
-      "stake_share_pct": 26.8
+      "stake_share_pct": 26.77
     },
     {
       "name": "9rkJMARqK6VBkcxG",
       "vote_pubkey": "HimWQUK61d9wxhw7EYu9jUje7xQiDs4jKexaTSvuCmXE",
-      "activated_stake_sol": 4368187,
+      "activated_stake_sol": 4368780,
       "commission": 8,
-      "epoch_credit_current": 461341249891,
+      "epoch_credit_current": 3299988318,
       "delinquent": false,
-      "stake_share_pct": 26.15
+      "stake_share_pct": 26.12
     },
     {
       "name": "GnC339vkyXRm1jRX",
       "vote_pubkey": "FKsC411dik9ktS6xPADxs4Fk2SCENvAiuccQHLAPndvk",
-      "activated_stake_sol": 4224511,
+      "activated_stake_sol": 4225068,
       "commission": 7,
-      "epoch_credit_current": 449285907230,
+      "epoch_credit_current": 5221015594,
       "delinquent": false,
-      "stake_share_pct": 25.29
+      "stake_share_pct": 25.26
     },
     {
       "name": "EkvdKhULbMFqjKBK",
       "vote_pubkey": "3ZYJxzCeweSoh2Jj7oCgencFs9y27iKmXJeqYapje1cj",
-      "activated_stake_sol": 4043854,
+      "activated_stake_sol": 4050449,
       "commission": 100,
-      "epoch_credit_current": 419282229638,
+      "epoch_credit_current": 2877752160,
       "delinquent": false,
-      "stake_share_pct": 24.21
+      "stake_share_pct": 24.22
     },
     {
       "name": "5ZqveVffQPiUbkjB",
       "vote_pubkey": "EcEowA4GKDsdVBF9PNAZa6c9M4WgYG8y4GnpZSUaqioS",
-      "activated_stake_sol": 4024777,
+      "activated_stake_sol": 4025403,
       "commission": 100,
-      "epoch_credit_current": 430005449032,
+      "epoch_credit_current": 2587000852,
       "delinquent": false,
-      "stake_share_pct": 24.09
-    },
-    {
-      "name": "BtsmiEEvnSuUnKxq",
-      "vote_pubkey": "G9x1mqewTeVnXLmv3FamYD5tq1AdS395RHH3MLQPj6TY",
-      "activated_stake_sol": 4004160,
-      "commission": 100,
-      "epoch_credit_current": 418726112956,
-      "delinquent": false,
-      "stake_share_pct": 23.97
+      "stake_share_pct": 24.07
     },
     {
       "name": "FBKFWadXZJahGtFi",
       "vote_pubkey": "AZoCYB4VgoM9DR9f1ZFcBn8xPSbtbqoxZnKJR7tkvEoX",
-      "activated_stake_sol": 4002136,
+      "activated_stake_sol": 4010003,
       "commission": 100,
-      "epoch_credit_current": 418933932412,
+      "epoch_credit_current": 4845460478,
       "delinquent": false,
-      "stake_share_pct": 23.96
+      "stake_share_pct": 23.98
+    },
+    {
+      "name": "BtsmiEEvnSuUnKxq",
+      "vote_pubkey": "G9x1mqewTeVnXLmv3FamYD5tq1AdS395RHH3MLQPj6TY",
+      "activated_stake_sol": 3999772,
+      "commission": 100,
+      "epoch_credit_current": 3710864374,
+      "delinquent": false,
+      "stake_share_pct": 23.92
     },
     {
       "name": "A1vqhA2fS6K7CvHs",
       "vote_pubkey": "HkFuE9NJahP7uA8RooXtp64UQb7XNUMVisWsJTgx3far",
-      "activated_stake_sol": 3967741,
+      "activated_stake_sol": 3952020,
       "commission": 100,
-      "epoch_credit_current": 415155498409,
+      "epoch_credit_current": 2847574032,
       "delinquent": false,
-      "stake_share_pct": 23.75
+      "stake_share_pct": 23.63
     },
     {
       "name": "Hz5aLvpKScNWoe9Y",
       "vote_pubkey": "H74qox1GASBWd94FWMyy6GVAbRVLf9SAMgbJ1tzSUAst",
-      "activated_stake_sol": 3914398,
+      "activated_stake_sol": 3921991,
       "commission": 100,
-      "epoch_credit_current": 400057323401,
+      "epoch_credit_current": 3106759700,
       "delinquent": false,
-      "stake_share_pct": 23.43
+      "stake_share_pct": 23.45
     },
     {
       "name": "87CcUxpyR72ZyfaZ",
       "vote_pubkey": "8Pep3GmYiijRALqrMKpez92cxvF4YPTzoZg83uXh14pW",
-      "activated_stake_sol": 3782118,
+      "activated_stake_sol": 3782698,
       "commission": 0,
-      "epoch_credit_current": 412478706998,
+      "epoch_credit_current": 4465069704,
       "delinquent": false,
-      "stake_share_pct": 22.64
+      "stake_share_pct": 22.62
     },
     {
       "name": "shftkxnsXmqAkmLg",
       "vote_pubkey": "shft7Fry1js37Hm9wq4dfwcZSp2DyKszeWMvEpjYCQ1",
-      "activated_stake_sol": 3760378,
+      "activated_stake_sol": 3760939,
       "commission": 0,
-      "epoch_credit_current": 390047359775,
+      "epoch_credit_current": 3040070096,
       "delinquent": false,
-      "stake_share_pct": 22.51
-    },
-    {
-      "name": "9eGrDohdNTAo61DR",
-      "vote_pubkey": "CvSb7wdQAFpHuSpTYTJnX5SYH4hCfQ9VuGnqrKaKwycB",
-      "activated_stake_sol": 3745236,
-      "commission": 5,
-      "epoch_credit_current": 424216013226,
-      "delinquent": false,
-      "stake_share_pct": 22.42
+      "stake_share_pct": 22.49
     },
     {
       "name": "3TJsiKUAmotqSU7Q",
       "vote_pubkey": "KRAKEnMdmT4EfM8ykTFH6yLoCd5vNLcQvJwF66Y2dag",
-      "activated_stake_sol": 3622015,
+      "activated_stake_sol": 3622489,
       "commission": 10,
-      "epoch_credit_current": 375821445418,
+      "epoch_credit_current": 3181815212,
       "delinquent": false,
-      "stake_share_pct": 21.68
+      "stake_share_pct": 21.66
     }
   ],
   "epoch": {
-    "number": 1121,
-    "progress_pct": 70.62,
-    "eta_hours": 7.62,
-    "slots_remaining": 126870
+    "number": 1122,
+    "progress_pct": 0.57,
+    "eta_hours": 25.9,
+    "slots_remaining": 429489
   },
   "derived": {
     "node_version": "?.?.?",
     "validators_summary": {
-      "active": 641,
-      "delinquent": 47,
-      "activated_stake_sol": 413632237,
-      "delinquent_stake_pct": 0.037,
+      "active": 640,
+      "delinquent": 50,
+      "activated_stake_sol": 416281809,
+      "delinquent_stake_pct": 0.492,
       "median_commission": 5,
-      "nakamoto_coefficient": 19,
-      "top10_stake_pct": 25.21,
-      "commission_0_pct": 32.0,
-      "commission_low_pct": 53.4,
-      "commission_high_pct": 14.7
+      "nakamoto_coefficient": 18,
+      "top10_stake_pct": 25.03,
+      "commission_0_pct": 32.3,
+      "commission_low_pct": 53.3,
+      "commission_high_pct": 14.4
     }
   },
   "alerts": [],
   "news": [
     {
-      "ts": 1797937551.1407568,
+      "ts": 1797965623.4060953,
       "source": "Agave Releases",
       "title": "Release v4.5.2",
       "link": "https://github.com/anza-xyz/agave/releases/tag/v4.5.2",
       "summary": "<p>\ud83d\udea7</p>\n<h2>What's Changed</h2>\n<ul>\n<li>v4.5: fix(scheduler): release blocked task chains on abort (backport of <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7104597902\" data-permission-text=\"Title is private\" data-url=\"https://github.com/anza-xyz/agave/issues"
     },
     {
-      "ts": 1797937551.1407568,
+      "ts": 1797965623.4060953,
       "source": "Agave Releases",
       "title": "Release v4.5.1",
       "link": "https://github.com/anza-xyz/agave/releases/tag/v4.5.1",
       "summary": "<p><a href=\"https://github.com/anza-xyz/agave/blob/v4.5/CHANGELOG.md\">https://github.com/anza-xyz/agave/blob/v4.5/CHANGELOG.md</a></p>\n<h2>What's Changed</h2>\n<ul>\n<li>v4.5: runtime: perf: defer lt hashing of modified accounts (backport of <a class=\"issue-link js-issue-link\" data-error-text=\"Failed "
     },
     {
-      "ts": 1797937551.1407568,
+      "ts": 1797965623.4060953,
       "source": "Agave Releases",
       "title": "Release v4.5.0",
       "link": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0",
       "summary": "<p>This is stable release recommended for general adoption.<br>\nIt is also recommended for Testnet and Devnet.</p>\n<p><a href=\"https://github.com/anza-xyz/agave/blob/v4.5/CHANGELOG.md\">https://github.com/anza-xyz/agave/blob/v4.5/CHANGELOG.md</a></p>\n<h2>What's Changed</h2>\n<ul>\n<li>v4.5: Ignore RUST"
     },
     {
-      "ts": 1797937551.1407568,
+      "ts": 1797965623.4060953,
       "source": "Agave Releases",
       "title": "Release v5.0.0-alpha.2",
       "link": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2",
       "summary": "<p>This is a pre-release for testing only. Do not deploy to mainnet, testnet, or any production host.</p>\n<p><a href=\"https://github.com/anza-xyz/agave/blob/master/CHANGELOG.md#edge-channel\">https://github.com/anza-xyz/agave/blob/master/CHANGELOG.md#edge-channel</a></p>\n<h2>What's Changed</h2>\n<ul>\n"
     },
     {
-      "ts": 1797937551.1407568,
+      "ts": 1797965623.4060953,
       "source": "Agave Releases",
       "title": "Release v4.5.0-rc.1",
       "link": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1",
       "summary": "<p>This is Mainnet-beta Upgrade Candidate release recommended for 20% adoption.<br>\nIt is also recommended for Testnet and Devnet.</p>\n<p><a href=\"https://github.com/anza-xyz/agave/blob/v4.5/CHANGELOG.md\">https://github.com/anza-xyz/agave/blob/v4.5/CHANGELOG.md</a></p>\n<h2>What's Changed</h2>\n<ul>\n<"
     },
     {
-      "ts": 1797937551.1407568,
+      "ts": 1797965623.4060953,
       "source": "Agave Releases",
       "title": "Release v4.5.0-rc.0",
       "link": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.0",
       "summary": "<p>This is Mainnet-beta Upgrade Candidate release.<br>\nIt is recommended for Testnet and Devnet.</p>\n<p><a href=\"https://github.com/anza-xyz/agave/blob/v4.5/CHANGELOG.md\">https://github.com/anza-xyz/agave/blob/v4.5/CHANGELOG.md</a></p>\n<h2>What's Changed</h2>\n<ul>\n<li>v4.5: Revert \"bpf_loader: move "
     },
     {
-      "ts": 1797937551.1407568,
+      "ts": 1797965623.4060953,
       "source": "Agave Releases",
       "title": "Release v5.0.0-alpha.1",
       "link": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.1",
       "summary": "<p>This is a pre-release for testing only. Do not deploy to mainnet, testnet, or any production host.</p>\n<p><a href=\"https://github.com/anza-xyz/agave/blob/master/CHANGELOG.md#edge-channel\">https://github.com/anza-xyz/agave/blob/master/CHANGELOG.md#edge-channel</a></p>\n<h2>What's Changed</h2>\n<ul>\n"
     },
     {
-      "ts": 1797937551.1407568,
+      "ts": 1797965623.4060953,
       "source": "Agave Releases",
       "title": "Release v4.5.0-beta.0",
       "link": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-beta.0",
       "summary": "<p>This is a testnet release.</p>\n<p><a href=\"https://github.com/anza-xyz/agave/blob/v4.5/CHANGELOG.md\">https://github.com/anza-xyz/agave/blob/v4.5/CHANGELOG.md</a></p>\n<h2>What's Changed</h2>\n<ul>\n<li>refactor(cli): use versioned messages and transactions throughout by <a class=\"user-mention notran"
     },
     {
-      "ts": 1797937551.1407568,
+      "ts": 1797965623.4060953,
       "source": "Cointelegraph",
       "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
       "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment",
@@ -378,31 +378,31 @@
   "sources": [
     {
       "name": "news",
-      "last_ok": 1797937551.158419,
+      "last_ok": 1797965623.4069967,
       "status": "ok",
       "items": 9
     },
     {
       "name": "defillama",
-      "last_ok": 1797937551.371817,
+      "last_ok": 1797965625.4806514,
       "status": "ok",
       "items": 5
     },
     {
       "name": "daa",
-      "last_ok": 1797937552.0356638,
+      "last_ok": 1797965626.5897057,
       "status": "error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0}",
       "items": 0
     },
     {
       "name": "coingecko",
-      "last_ok": 1797937554.4337766,
+      "last_ok": 1797965627.1063833,
       "status": "ok",
       "items": 3
     },
     {
       "name": "rpc",
-      "last_ok": 1797937556.9437892,
+      "last_ok": 1797965630.0638235,
       "status": "ok",
       "items": 24
     }
