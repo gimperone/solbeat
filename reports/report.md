@@ -1,6 +1,6 @@
 # SolBeat — Solana Ecosystem Report
 
-_Auto-generated on 2026-12-23 19:49 UTC. All data collected keyless from public APIs._
+_Auto-generated on 2026-12-23 23:59 UTC. All data collected keyless from public APIs._
 
 ## 🚨 Active anomalies (0 critical, 0 warnings)
 None detected in the current window. ✅
@@ -8,49 +8,48 @@ None detected in the current window. ✅
 ## ⚡ Network performance
 | Metric | Value |
 |---|---|
-| TPS (total, ~last min avg) | 2395 |
-| TPS (non-vote) | 2395 |
-| Avg slot time | 216 ms |
+| TPS (total, ~last min avg) | 1836 |
+| TPS (non-vote) | 1836 |
+| Avg slot time | 217 ms |
 | Median tx fee | n/a |
-| Slot height | 485,120,977 |
-| Epoch progress | 96.5% (#1122) · ends in ~0.9h |
+| Slot height | 485,190,484 |
+| Epoch progress | 12.6% (#1123) · ends in ~22.76h |
 
 ## 🗳️ Validators
-- Active validators: **640** · Delinquent: **50** (0.05% of stake)
-- Total active stake: **416,281,809 SOL** · Median commission: **5%**
-- **Nakamoto coefficient: 18** validators to reach 34% stake · Top-10 hold **25.03%** of stake
-- Commission distribution: 31.6% at 0% · 53.3% at 1-9% · 15.2% at ≥10%
+- Active validators: **640** · Delinquent: **50** (0.06% of stake)
+- Total active stake: **416,202,155 SOL** · Median commission: **5%**
+- **Nakamoto coefficient: 18** validators to reach 34% stake · Top-10 hold **25.06%** of stake
+- Commission distribution: 31.7% at 0% · 53.0% at 1-9% · 15.3% at ≥10%
 
 | # | Validator | Stake (SOL) | Commission | Credits (epoch) | Status |
 |---|---|---|---|---|---|
-| 1 | AgasPtDaFpC1b9Zu | 16,724,183 | 7% | 2380366563266 | active |
-| 2 | HEL1USMZKAL2odpN | 16,297,727 | 0% | 2311683992968 | active |
-| 3 | DRpbCBMxVnDK7maP | 11,071,957 | 0% | 1583321999405 | active |
-| 4 | 7jtWrBuj9k2E5Rno | 10,439,983 | 10% | 1468665834561 | active |
-| 5 | E1r4Psq84tHfQ6aP | 9,876,489 | 0% | 1430924765832 | active |
-| 6 | E8fRwe9kbkZLYVMq | 9,256,642 | 7% | 1314288844809 | active |
-| 7 | JUPiTERkf97eKN22 | 8,918,133 | 5% | 1279292461782 | active |
-| 8 | EvnRmnMrd69kFdbL | 8,112,296 | 7% | 1148590699561 | active |
-| 9 | Awes4Tr6TX8JDzEh | 6,942,384 | 0% | 983177898136 | active |
-| 10 | 5pPRHniefFjkiaAr | 6,544,999 | 5% | 939546257040 | active |
+| 1 | AgasPtDaFpC1b9Zu | 16,735,594 | 7% | 324714300158 | active |
+| 2 | HEL1USMZKAL2odpN | 16,308,047 | 0% | 298336199940 | active |
+| 3 | DRpbCBMxVnDK7maP | 11,091,278 | 0% | 200713140242 | active |
+| 4 | 7jtWrBuj9k2E5Rno | 10,473,619 | 10% | 191765132957 | active |
+| 5 | E1r4Psq84tHfQ6aP | 9,878,026 | 0% | 177414402357 | active |
+| 6 | E8fRwe9kbkZLYVMq | 9,256,039 | 7% | 174779068200 | active |
+| 7 | JUPiTERkf97eKN22 | 8,923,483 | 5% | 161988995478 | active |
+| 8 | EvnRmnMrd69kFdbL | 8,127,460 | 7% | 145387856264 | active |
+| 9 | Awes4Tr6TX8JDzEh | 6,950,412 | 0% | 127465918048 | active |
+| 10 | 5pPRHniefFjkiaAr | 6,576,669 | 5% | 123775232472 | active |
 
 ## 💹 Economic indicators
 | Metric | Value |
 |---|---|
-| SOL price | $59.26 (+3.1% 24h) |
-| Market cap | $35.34B |
-| DeFi TVL (Solana) | $4.03B |
+| SOL price | $59.11 (-2.1% 24h) |
+| Market cap | $35.28B |
+| DeFi TVL (Solana) | $4.04B |
 | DEX volume 24h | $1.45B |
 | Chain fees 24h (REV proxy) | $6.4M |
 | Stablecoin supply | $12.78B |
-| SOL circulating supply | 596,472,515 |
+| SOL circulating supply | 596,527,729 |
 | Est. daily active addresses | n/a |
 | RWA / tokenized assets TVL* | $786.8M |
 
 \* Methodology notes in README.md (sampling-based estimates, keyless data only).
 
 ## 📰 Ecosystem & community news (auto-filtered)
-- [Agave Releases] [Release v4.5.2](https://github.com/anza-xyz/agave/releases/tag/v4.5.2) _12-23_
 - [Agave Releases] [Release v4.5.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.1) _12-23_
 - [Agave Releases] [Release v4.5.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0) _12-23_
 - [Agave Releases] [Release v5.0.0-alpha.2](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2) _12-23_
@@ -66,7 +65,7 @@ None detected in the current window. ✅
 - **Agave v2.x** — mainnet: Anza's maintained validator client; ongoing scheduling/priority-fee market improvements. [link](https://github.com/anza-xyz/agave)
 
 ## 📡 Source health
-- ✅ **news**: ok (last success 0 min ago, 8 items)
+- ✅ **news**: ok (last success 0 min ago, 7 items)
 - ✅ **defillama**: ok (last success 0 min ago, 5 items)
 - ✅ **coingecko**: ok (last success 0 min ago, 3 items)
 - ✅ **rpc**: ok (last success 0 min ago, 24 items)
