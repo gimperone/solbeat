@@ -1,6 +1,6 @@
 # SolBeat — Solana Ecosystem Report
 
-_Auto-generated on 2026-12-24 19:50 UTC. All data collected keyless from public APIs._
+_Auto-generated on 2026-12-24 23:57 UTC. All data collected keyless from public APIs._
 
 ## 🚨 Active anomalies (0 critical, 0 warnings)
 None detected in the current window. ✅
@@ -8,44 +8,44 @@ None detected in the current window. ✅
 ## ⚡ Network performance
 | Metric | Value |
 |---|---|
-| TPS (total, ~last min avg) | 1704 |
-| TPS (non-vote) | 1704 |
+| TPS (total, ~last min avg) | 1867 |
+| TPS (non-vote) | 1867 |
 | Avg slot time | 217 ms |
 | Median tx fee | n/a |
-| Slot height | 485,520,155 |
-| Epoch progress | 88.9% (#1123) · ends in ~2.88h |
+| Slot height | 485,588,804 |
+| Epoch progress | 4.8% (#1124) · ends in ~24.75h |
 
 ## 🗳️ Validators
-- Active validators: **640** · Delinquent: **50** (0.28% of stake)
-- Total active stake: **416,202,155 SOL** · Median commission: **5%**
-- **Nakamoto coefficient: 18** validators to reach 34% stake · Top-10 hold **25.06%** of stake
-- Commission distribution: 31.4% at 0% · 53.1% at 1-9% · 15.5% at ≥10%
+- Active validators: **642** · Delinquent: **48** (0.02% of stake)
+- Total active stake: **416,606,916 SOL** · Median commission: **5%**
+- **Nakamoto coefficient: 18** validators to reach 34% stake · Top-10 hold **25.16%** of stake
+- Commission distribution: 31.8% at 0% · 53.1% at 1-9% · 15.1% at ≥10%
 
 | # | Validator | Stake (SOL) | Commission | Credits (epoch) | Status |
 |---|---|---|---|---|---|
-| 1 | AgasPtDaFpC1b9Zu | 16,735,594 | 7% | 2194591058788 | active |
-| 2 | HEL1USMZKAL2odpN | 16,308,047 | 0% | 2106674730751 | active |
-| 3 | DRpbCBMxVnDK7maP | 11,091,278 | 0% | 1428112447626 | active |
-| 4 | 7jtWrBuj9k2E5Rno | 10,473,619 | 10% | 1363387110007 | active |
-| 5 | E1r4Psq84tHfQ6aP | 9,878,026 | 0% | 1263734102816 | active |
-| 6 | E8fRwe9kbkZLYVMq | 9,256,039 | 7% | 1227722345475 | active |
-| 7 | JUPiTERkf97eKN22 | 8,923,483 | 5% | 1154950027335 | active |
-| 8 | EvnRmnMrd69kFdbL | 8,127,460 | 7% | 1071753682927 | active |
-| 9 | Awes4Tr6TX8JDzEh | 6,950,412 | 0% | 920864532924 | active |
-| 10 | 5pPRHniefFjkiaAr | 6,576,669 | 5% | 869044852577 | active |
+| 1 | AgasPtDaFpC1b9Zu | 17,203,129 | 7% | 119783476568 | active |
+| 2 | HEL1USMZKAL2odpN | 16,288,387 | 0% | 113755428644 | active |
+| 3 | DRpbCBMxVnDK7maP | 11,112,926 | 0% | 76048368227 | active |
+| 4 | 7jtWrBuj9k2E5Rno | 10,463,897 | 10% | 71259306830 | active |
+| 5 | E1r4Psq84tHfQ6aP | 9,881,856 | 0% | 63550312964 | active |
+| 6 | E8fRwe9kbkZLYVMq | 9,248,954 | 7% | 64952337855 | active |
+| 7 | JUPiTERkf97eKN22 | 8,931,338 | 5% | 61019638809 | active |
+| 8 | EvnRmnMrd69kFdbL | 8,139,604 | 7% | 58483245038 | active |
+| 9 | Awes4Tr6TX8JDzEh | 6,950,743 | 0% | 47247344122 | active |
+| 10 | 5pPRHniefFjkiaAr | 6,587,477 | 5% | 44217792098 | active |
 
 ## 💹 Economic indicators
 | Metric | Value |
 |---|---|
-| SOL price | $59.83 (+1.0% 24h) |
-| Market cap | $35.68B |
-| DeFi TVL (Solana) | $4.12B |
+| SOL price | $61.30 (+3.6% 24h) |
+| Market cap | $36.57B |
+| DeFi TVL (Solana) | $4.09B |
 | DEX volume 24h | $1.24B |
 | Chain fees 24h (REV proxy) | $6.4M |
 | Stablecoin supply | $12.66B |
-| SOL circulating supply | 596,527,415 |
+| SOL circulating supply | 596,582,491 |
 | Est. daily active addresses | n/a |
-| RWA / tokenized assets TVL* | $785.9M |
+| RWA / tokenized assets TVL* | $786.1M |
 
 \* Methodology notes in README.md (sampling-based estimates, keyless data only).
 
@@ -66,8 +66,8 @@ None detected in the current window. ✅
 - **Agave v2.x** — mainnet: Anza's maintained validator client; ongoing scheduling/priority-fee market improvements. [link](https://github.com/anza-xyz/agave)
 
 ## 📡 Source health
-- ✅ **defillama**: ok (last success 0 min ago, 5 items)
 - ✅ **news**: ok (last success 0 min ago, 8 items)
+- ✅ **defillama**: ok (last success 0 min ago, 5 items)
 - ✅ **coingecko**: ok (last success 0 min ago, 3 items)
 - ✅ **rpc**: ok (last success 0 min ago, 24 items)
 - ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0} (last success 0 min ago, 0 items)
