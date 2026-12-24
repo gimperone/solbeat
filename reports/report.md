@@ -1,6 +1,6 @@
 # SolBeat — Solana Ecosystem Report
 
-_Auto-generated on 2026-12-23 23:59 UTC. All data collected keyless from public APIs._
+_Auto-generated on 2026-12-24 05:53 UTC. All data collected keyless from public APIs._
 
 ## 🚨 Active anomalies (0 critical, 0 warnings)
 None detected in the current window. ✅
@@ -8,55 +8,56 @@ None detected in the current window. ✅
 ## ⚡ Network performance
 | Metric | Value |
 |---|---|
-| TPS (total, ~last min avg) | 1836 |
-| TPS (non-vote) | 1836 |
-| Avg slot time | 217 ms |
+| TPS (total, ~last min avg) | 1451 |
+| TPS (non-vote) | 1451 |
+| Avg slot time | 216 ms |
 | Median tx fee | n/a |
-| Slot height | 485,190,484 |
-| Epoch progress | 12.6% (#1123) · ends in ~22.76h |
+| Slot height | 485,288,610 |
+| Epoch progress | 35.3% (#1123) · ends in ~16.75h |
 
 ## 🗳️ Validators
-- Active validators: **640** · Delinquent: **50** (0.06% of stake)
+- Active validators: **640** · Delinquent: **50** (0.04% of stake)
 - Total active stake: **416,202,155 SOL** · Median commission: **5%**
 - **Nakamoto coefficient: 18** validators to reach 34% stake · Top-10 hold **25.06%** of stake
-- Commission distribution: 31.7% at 0% · 53.0% at 1-9% · 15.3% at ≥10%
+- Commission distribution: 31.7% at 0% · 53.1% at 1-9% · 15.2% at ≥10%
 
 | # | Validator | Stake (SOL) | Commission | Credits (epoch) | Status |
 |---|---|---|---|---|---|
-| 1 | AgasPtDaFpC1b9Zu | 16,735,594 | 7% | 324714300158 | active |
-| 2 | HEL1USMZKAL2odpN | 16,308,047 | 0% | 298336199940 | active |
-| 3 | DRpbCBMxVnDK7maP | 11,091,278 | 0% | 200713140242 | active |
-| 4 | 7jtWrBuj9k2E5Rno | 10,473,619 | 10% | 191765132957 | active |
-| 5 | E1r4Psq84tHfQ6aP | 9,878,026 | 0% | 177414402357 | active |
-| 6 | E8fRwe9kbkZLYVMq | 9,256,039 | 7% | 174779068200 | active |
-| 7 | JUPiTERkf97eKN22 | 8,923,483 | 5% | 161988995478 | active |
-| 8 | EvnRmnMrd69kFdbL | 8,127,460 | 7% | 145387856264 | active |
-| 9 | Awes4Tr6TX8JDzEh | 6,950,412 | 0% | 127465918048 | active |
-| 10 | 5pPRHniefFjkiaAr | 6,576,669 | 5% | 123775232472 | active |
+| 1 | AgasPtDaFpC1b9Zu | 16,735,594 | 7% | 879078391272 | active |
+| 2 | HEL1USMZKAL2odpN | 16,308,047 | 0% | 839312494232 | active |
+| 3 | DRpbCBMxVnDK7maP | 11,091,278 | 0% | 578540132716 | active |
+| 4 | 7jtWrBuj9k2E5Rno | 10,473,619 | 10% | 545307655009 | active |
+| 5 | E1r4Psq84tHfQ6aP | 9,878,026 | 0% | 493533139451 | active |
+| 6 | E8fRwe9kbkZLYVMq | 9,256,039 | 7% | 489900720040 | active |
+| 7 | JUPiTERkf97eKN22 | 8,923,483 | 5% | 459818887100 | active |
+| 8 | EvnRmnMrd69kFdbL | 8,127,460 | 7% | 410145724933 | active |
+| 9 | Awes4Tr6TX8JDzEh | 6,950,412 | 0% | 367563960842 | active |
+| 10 | 5pPRHniefFjkiaAr | 6,576,669 | 5% | 347015400444 | active |
 
 ## 💹 Economic indicators
 | Metric | Value |
 |---|---|
-| SOL price | $59.11 (-2.1% 24h) |
-| Market cap | $35.28B |
-| DeFi TVL (Solana) | $4.04B |
-| DEX volume 24h | $1.45B |
+| SOL price | $59.45 (+1.9% 24h) |
+| Market cap | $35.47B |
+| DeFi TVL (Solana) | $4.05B |
+| DEX volume 24h | $1.33B |
 | Chain fees 24h (REV proxy) | $6.4M |
-| Stablecoin supply | $12.78B |
-| SOL circulating supply | 596,527,729 |
+| Stablecoin supply | $12.68B |
+| SOL circulating supply | 596,527,636 |
 | Est. daily active addresses | n/a |
 | RWA / tokenized assets TVL* | $786.8M |
 
 \* Methodology notes in README.md (sampling-based estimates, keyless data only).
 
 ## 📰 Ecosystem & community news (auto-filtered)
-- [Agave Releases] [Release v4.5.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.1) _12-23_
-- [Agave Releases] [Release v4.5.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0) _12-23_
-- [Agave Releases] [Release v5.0.0-alpha.2](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2) _12-23_
-- [Agave Releases] [Release v4.5.0-rc.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1) _12-23_
-- [Agave Releases] [Release v4.5.0-rc.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.0) _12-23_
-- [Agave Releases] [Release v5.0.0-alpha.1](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.1) _12-23_
-- [Agave Releases] [Release v4.5.0-beta.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-beta.0) _12-23_
+- [Agave Releases] [Release v4.5.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.1) _12-24_
+- [Agave Releases] [Release v4.5.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0) _12-24_
+- [Agave Releases] [Release v5.0.0-alpha.2](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2) _12-24_
+- [Agave Releases] [Release v4.5.0-rc.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1) _12-24_
+- [Agave Releases] [Release v4.5.0-rc.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.0) _12-24_
+- [Agave Releases] [Release v5.0.0-alpha.1](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.1) _12-24_
+- [Agave Releases] [Release v4.5.0-beta.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-beta.0) _12-24_
+- [CoinDesk] [SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid](https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid) _12-24_
 
 ## 🛣️ Upcoming upgrades & developments (curated)
 - **Alpenglow** — research/rollout: New consensus protocol replacing TowerBFT+PoH, target ~100-150ms finality. [link](https://www.anza.xyz/blog/alpenglow-a-new-consensus-for-solana)
@@ -65,11 +66,11 @@ None detected in the current window. ✅
 - **Agave v2.x** — mainnet: Anza's maintained validator client; ongoing scheduling/priority-fee market improvements. [link](https://github.com/anza-xyz/agave)
 
 ## 📡 Source health
-- ✅ **news**: ok (last success 0 min ago, 7 items)
+- ✅ **news**: ok (last success 0 min ago, 8 items)
 - ✅ **defillama**: ok (last success 0 min ago, 5 items)
 - ✅ **coingecko**: ok (last success 0 min ago, 3 items)
-- ✅ **rpc**: ok (last success 0 min ago, 24 items)
 - ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0} (last success 0 min ago, 0 items)
+- ✅ **rpc**: ok (last success 0 min ago, 24 items)
 
 ---
 _Generated by [SolBeat](https://github.com/) — pure Python stdlib, zero API keys._
