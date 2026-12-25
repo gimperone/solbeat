@@ -1,6 +1,6 @@
 # SolBeat — Solana Ecosystem Report
 
-_Auto-generated on 2026-12-24 23:57 UTC. All data collected keyless from public APIs._
+_Auto-generated on 2026-12-25 05:41 UTC. All data collected keyless from public APIs._
 
 ## 🚨 Active anomalies (0 critical, 0 warnings)
 None detected in the current window. ✅
@@ -8,12 +8,12 @@ None detected in the current window. ✅
 ## ⚡ Network performance
 | Metric | Value |
 |---|---|
-| TPS (total, ~last min avg) | 1867 |
-| TPS (non-vote) | 1867 |
-| Avg slot time | 217 ms |
+| TPS (total, ~last min avg) | 1578 |
+| TPS (non-vote) | 1578 |
+| Avg slot time | 216 ms |
 | Median tx fee | n/a |
-| Slot height | 485,588,804 |
-| Epoch progress | 4.8% (#1124) · ends in ~24.75h |
+| Slot height | 485,684,209 |
+| Epoch progress | 26.9% (#1124) · ends in ~18.97h |
 
 ## 🗳️ Validators
 - Active validators: **642** · Delinquent: **48** (0.02% of stake)
@@ -23,41 +23,41 @@ None detected in the current window. ✅
 
 | # | Validator | Stake (SOL) | Commission | Credits (epoch) | Status |
 |---|---|---|---|---|---|
-| 1 | AgasPtDaFpC1b9Zu | 17,203,129 | 7% | 119783476568 | active |
-| 2 | HEL1USMZKAL2odpN | 16,288,387 | 0% | 113755428644 | active |
-| 3 | DRpbCBMxVnDK7maP | 11,112,926 | 0% | 76048368227 | active |
-| 4 | 7jtWrBuj9k2E5Rno | 10,463,897 | 10% | 71259306830 | active |
-| 5 | E1r4Psq84tHfQ6aP | 9,881,856 | 0% | 63550312964 | active |
-| 6 | E8fRwe9kbkZLYVMq | 9,248,954 | 7% | 64952337855 | active |
-| 7 | JUPiTERkf97eKN22 | 8,931,338 | 5% | 61019638809 | active |
-| 8 | EvnRmnMrd69kFdbL | 8,139,604 | 7% | 58483245038 | active |
-| 9 | Awes4Tr6TX8JDzEh | 6,950,743 | 0% | 47247344122 | active |
-| 10 | 5pPRHniefFjkiaAr | 6,587,477 | 5% | 44217792098 | active |
+| 1 | AgasPtDaFpC1b9Zu | 17,203,129 | 7% | 658610805384 | active |
+| 2 | HEL1USMZKAL2odpN | 16,288,387 | 0% | 646773762200 | active |
+| 3 | DRpbCBMxVnDK7maP | 11,112,926 | 0% | 437505848969 | active |
+| 4 | 7jtWrBuj9k2E5Rno | 10,463,897 | 10% | 407791740694 | active |
+| 5 | E1r4Psq84tHfQ6aP | 9,881,856 | 0% | 400183248379 | active |
+| 6 | E8fRwe9kbkZLYVMq | 9,248,954 | 7% | 364327504504 | active |
+| 7 | JUPiTERkf97eKN22 | 8,931,338 | 5% | 350383696017 | active |
+| 8 | EvnRmnMrd69kFdbL | 8,139,604 | 7% | 320712626501 | active |
+| 9 | Awes4Tr6TX8JDzEh | 6,950,743 | 0% | 269663794941 | active |
+| 10 | 5pPRHniefFjkiaAr | 6,587,477 | 5% | 256304779714 | active |
 
 ## 💹 Economic indicators
 | Metric | Value |
 |---|---|
-| SOL price | $61.30 (+3.6% 24h) |
-| Market cap | $36.57B |
-| DeFi TVL (Solana) | $4.09B |
-| DEX volume 24h | $1.24B |
-| Chain fees 24h (REV proxy) | $6.4M |
-| Stablecoin supply | $12.66B |
-| SOL circulating supply | 596,582,491 |
+| SOL price | $61.62 (+3.9% 24h) |
+| Market cap | $36.76B |
+| DeFi TVL (Solana) | $4.13B |
+| DEX volume 24h | $1.39B |
+| Chain fees 24h (REV proxy) | $5.8M |
+| Stablecoin supply | $12.80B |
+| SOL circulating supply | 596,582,390 |
 | Est. daily active addresses | n/a |
-| RWA / tokenized assets TVL* | $786.1M |
+| RWA / tokenized assets TVL* | $796.2M |
 
 \* Methodology notes in README.md (sampling-based estimates, keyless data only).
 
 ## 📰 Ecosystem & community news (auto-filtered)
-- [Agave Releases] [Release v4.5.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.1) _12-24_
-- [Agave Releases] [Release v4.5.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0) _12-24_
-- [Agave Releases] [Release v5.0.0-alpha.2](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2) _12-24_
-- [Agave Releases] [Release v4.5.0-rc.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1) _12-24_
-- [Agave Releases] [Release v4.5.0-rc.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.0) _12-24_
-- [Agave Releases] [Release v5.0.0-alpha.1](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.1) _12-24_
-- [Agave Releases] [Release v4.5.0-beta.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-beta.0) _12-24_
-- [CoinDesk] [SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid](https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid) _12-24_
+- [Agave Releases] [Release v4.5.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.1) _12-25_
+- [Agave Releases] [Release v4.5.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0) _12-25_
+- [Agave Releases] [Release v5.0.0-alpha.2](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2) _12-25_
+- [Agave Releases] [Release v4.5.0-rc.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1) _12-25_
+- [Agave Releases] [Release v4.5.0-rc.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.0) _12-25_
+- [Agave Releases] [Release v5.0.0-alpha.1](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.1) _12-25_
+- [Agave Releases] [Release v4.5.0-beta.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-beta.0) _12-25_
+- [CoinDesk] [SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid](https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid) _12-25_
 
 ## 🛣️ Upcoming upgrades & developments (curated)
 - **Alpenglow** — research/rollout: New consensus protocol replacing TowerBFT+PoH, target ~100-150ms finality. [link](https://www.anza.xyz/blog/alpenglow-a-new-consensus-for-solana)
@@ -68,9 +68,9 @@ None detected in the current window. ✅
 ## 📡 Source health
 - ✅ **news**: ok (last success 0 min ago, 8 items)
 - ✅ **defillama**: ok (last success 0 min ago, 5 items)
+- ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0} (last success 0 min ago, 0 items)
 - ✅ **coingecko**: ok (last success 0 min ago, 3 items)
 - ✅ **rpc**: ok (last success 0 min ago, 24 items)
-- ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0} (last success 0 min ago, 0 items)
 
 ---
 _Generated by [SolBeat](https://github.com/) — pure Python stdlib, zero API keys._
