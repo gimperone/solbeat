@@ -1,6 +1,6 @@
 # SolBeat — Solana Ecosystem Report
 
-_Auto-generated on 2026-12-27 15:55 UTC. All data collected keyless from public APIs._
+_Auto-generated on 2026-12-27 20:27 UTC. All data collected keyless from public APIs._
 
 ## 🚨 Active anomalies (0 critical, 0 warnings)
 None detected in the current window. ✅
@@ -8,44 +8,44 @@ None detected in the current window. ✅
 ## ⚡ Network performance
 | Metric | Value |
 |---|---|
-| TPS (total, ~last min avg) | 1852 |
-| TPS (non-vote) | 1852 |
-| Avg slot time | 216 ms |
+| TPS (total, ~last min avg) | 2199 |
+| TPS (non-vote) | 2199 |
+| Avg slot time | 217 ms |
 | Median tx fee | n/a |
-| Slot height | 486,654,449 |
-| Epoch progress | 51.5% (#1126) · ends in ~12.58h |
+| Slot height | 486,729,863 |
+| Epoch progress | 68.9% (#1126) · ends in ~8.07h |
 
 ## 🗳️ Validators
 - Active validators: **638** · Delinquent: **53** (0.06% of stake)
 - Total active stake: **415,765,459 SOL** · Median commission: **5%**
 - **Nakamoto coefficient: 18** validators to reach 34% stake · Top-10 hold **25.19%** of stake
-- Commission distribution: 32.0% at 0% · 53.3% at 1-9% · 14.7% at ≥10%
+- Commission distribution: 32.1% at 0% · 53.3% at 1-9% · 14.6% at ≥10%
 
 | # | Validator | Stake (SOL) | Commission | Credits (epoch) | Status |
 |---|---|---|---|---|---|
-| 1 | AgasPtDaFpC1b9Zu | 17,221,211 | 7% | 1301706362518 | active |
-| 2 | HEL1USMZKAL2odpN | 16,295,510 | 0% | 1228057460873 | active |
-| 3 | DRpbCBMxVnDK7maP | 11,154,319 | 0% | 848636449272 | active |
-| 4 | 7jtWrBuj9k2E5Rno | 10,445,423 | 10% | 772989287339 | active |
-| 5 | E1r4Psq84tHfQ6aP | 9,884,768 | 0% | 748839129626 | active |
-| 6 | E8fRwe9kbkZLYVMq | 9,065,285 | 7% | 698247743534 | active |
-| 7 | JUPiTERkf97eKN22 | 8,966,481 | 5% | 665172937557 | active |
-| 8 | EvnRmnMrd69kFdbL | 8,154,256 | 7% | 624667843394 | active |
-| 9 | Awes4Tr6TX8JDzEh | 6,950,403 | 0% | 528159121942 | active |
-| 10 | 5pPRHniefFjkiaAr | 6,600,848 | 5% | 493559873629 | active |
+| 1 | AgasPtDaFpC1b9Zu | 17,221,211 | 7% | 1736545222707 | active |
+| 2 | HEL1USMZKAL2odpN | 16,295,510 | 0% | 1625785992416 | active |
+| 3 | DRpbCBMxVnDK7maP | 11,154,319 | 0% | 1126854264373 | active |
+| 4 | 7jtWrBuj9k2E5Rno | 10,445,423 | 10% | 1047482411355 | active |
+| 5 | E1r4Psq84tHfQ6aP | 9,884,768 | 0% | 1000396401595 | active |
+| 6 | E8fRwe9kbkZLYVMq | 9,065,285 | 7% | 936716023124 | active |
+| 7 | JUPiTERkf97eKN22 | 8,966,481 | 5% | 893343428946 | active |
+| 8 | EvnRmnMrd69kFdbL | 8,154,256 | 7% | 822541864388 | active |
+| 9 | Awes4Tr6TX8JDzEh | 6,950,403 | 0% | 701333876502 | active |
+| 10 | 5pPRHniefFjkiaAr | 6,600,848 | 5% | 658806068348 | active |
 
 ## 💹 Economic indicators
 | Metric | Value |
 |---|---|
-| SOL price | $60.70 (+1.1% 24h) |
-| Market cap | $36.21B |
-| DeFi TVL (Solana) | $4.10B |
+| SOL price | $60.91 (+1.3% 24h) |
+| Market cap | $36.34B |
+| DeFi TVL (Solana) | $4.13B |
 | DEX volume 24h | $908.1M |
 | Chain fees 24h (REV proxy) | $5.3M |
 | Stablecoin supply | $12.74B |
-| SOL circulating supply | 596,691,642 |
+| SOL circulating supply | 596,691,552 |
 | Est. daily active addresses | n/a |
-| RWA / tokenized assets TVL* | $806.7M |
+| RWA / tokenized assets TVL* | $806.8M |
 
 \* Methodology notes in README.md (sampling-based estimates, keyless data only).
 
@@ -65,10 +65,10 @@ None detected in the current window. ✅
 - **Agave v2.x** — mainnet: Anza's maintained validator client; ongoing scheduling/priority-fee market improvements. [link](https://github.com/anza-xyz/agave)
 
 ## 📡 Source health
-- ✅ **news**: ok (last success 0 min ago, 7 items)
 - ✅ **defillama**: ok (last success 0 min ago, 5 items)
-- ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0} (last success 0 min ago, 0 items)
+- ✅ **news**: ok (last success 0 min ago, 7 items)
 - ✅ **coingecko**: ok (last success 0 min ago, 3 items)
+- ❌ **daa**: error: block sampling inconclusive this round: {'fee_sample_txs': 0, 'fee_sample_blocks': 0} (last success 0 min ago, 0 items)
 - ✅ **rpc**: ok (last success 0 min ago, 24 items)
 
 ---
